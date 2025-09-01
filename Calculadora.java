@@ -15,6 +15,14 @@ public class Calculadora {
             }
 
     }
+
+    public int subtrair(int num1, int num2){
+        return num1-num2;
+    }
+
+    public int multiplicar(int num1, int num2){
+        return num1*num2;
+    }
     
     public static void main(String[] args) {
 
@@ -32,5 +40,11 @@ public class Calculadora {
         
         int resultado2 = calc.dividir(num1, num2);
         System.out.println("Resultado divisão: " + resultado2);
+
+        int resultado3 = calc.subtrair(num1, num2);
+        System.out.println("Resultado subtração: " + resultado3);
+
+        int resultado4 = calc.multiplicar(num1, num2);
+        System.out.println("Resultado multiplicação: " + resultado4);
     }
 }
