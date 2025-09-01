@@ -1,11 +1,12 @@
 import javax.swing.*;
+import java.awt.*;
 import java.awt.event.ActionEvent;
 import java.awt.event.ActionListener;
 
 public class CalculadoraGUI {
     public static void main(String[] args) {
         JFrame frame = new JFrame("Calculadora");
-        JPanel panel = new JPanel();
+        JPanel panel = new JPanel(new FlowLayout(FlowLayout.LEFT, 5, 5));
         
         JTextField campoNum1 = new JTextField(10);
         JTextField campoNum2 = new JTextField(10);
